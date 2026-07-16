@@ -5,5 +5,22 @@
 body {
   background-color: white;
   color: black;
+  /*
   font-family: Verdana;
+  */
+}
+
+.basic-grid {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1px;
+  /*
+  background: black;
+  border: 1px solid black;
+  */
+}
+
+.basic-grid > div {
+  background: white;
+  padding: 0.5rem 1rem;
 }
