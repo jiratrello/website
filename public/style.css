@@ -6,7 +6,7 @@ body {
   background-color: white;
   color: black;
   /*
-  font-family: Verdana;
+  font-family: 'Courier New', Courier, monospace;
   */
 }
 
@@ -21,6 +21,8 @@ body {
 }
 
 .basic-grid > div {
+  /*
   background: white;
-  padding: 0.5rem 1rem;
+  */
+  padding: 1rem 0rem;
 }
