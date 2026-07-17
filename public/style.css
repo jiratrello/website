@@ -10,6 +10,12 @@ body {
   */
 }
 
+.content {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 0 1rem; /* a little breathing room on small screens */
+}
+
 .basic-grid {
   display: grid;
   grid-template-columns: 8rem 1fr;
